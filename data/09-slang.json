@@ -1,0 +1,34 @@
+{
+  "order": 9,
+  "id": "slang",
+  "zh": "术语与黑话",
+  "en": "Slang & Abbreviations",
+  "desc": "中文社区的常用黑话与缩写。黑话往往只有中文圈在用，所以英／日／韩列给出它真正指代的名词，备注说明来历。",
+  "subs": [
+    { "id": "slang-zh", "zh": "中文社区黑话", "en": "Community Slang" },
+    { "id": "slang-abbr", "zh": "缩写与简称", "en": "Abbreviations" }
+  ],
+  "entries": [
+    {"id":"x-zh-01","sub":"slang-zh","zh":"石头","zhAlt":"青辉石","en":"Pyroxene","ja":"青輝石","ko":"청휘석","note":"最常用的简称，抽卡资源","source":"社区"},
+    {"id":"x-zh-02","sub":"slang-zh","zh":"母猪石","zhAlt":"神名碎片","en":"Divine Fragment","ja":"神名の欠片","ko":"신명의 파편","note":"戏谑叫法，来源是“能一直生碎片”","source":"社区"},
+    {"id":"x-zh-03","sub":"slang-zh","zh":"管账婆","zhAlt":"扇喜葵","en":"Aoi","ja":"アオイ","ko":"아오이","note":"掌管联邦学生会财务而得名","source":"社区"},
+    {"id":"x-zh-04","sub":"slang-zh","zh":"大叔","zhAlt":"小鸟游星野","en":"Hoshino","ja":"ホシノ","ko":"호시노","note":"出自星野的自称","source":"社区"},
+    {"id":"x-zh-05","sub":"slang-zh","zh":"小仓唯","zhAlt":"砂狼白子","en":"Shiroko","ja":"シロコ","ko":"시로코","note":"声优梗：白子的CV是小仓唯","source":"社区"},
+    {"id":"x-zh-06","sub":"slang-zh","zh":"大可爱","zhAlt":"空崎日奈","en":"Hina","ja":"ヒナ","ko":"히나","note":"玩家对日奈的昵称","source":"社区"},
+    {"id":"x-zh-07","sub":"slang-zh","zh":"社长","zhAlt":"陆八魔爱露","en":"Aru","ja":"アル","ko":"아루","note":"便利屋68社长的简称","source":"社区"},
+    {"id":"x-zh-08","sub":"slang-zh","zh":"富婆","zhAlt":"十六夜野宫","en":"Nonomi","ja":"ノノミ","ko":"노노미","note":"大小姐设定的调侃","source":"社区"},
+    {"id":"x-zh-09","sub":"slang-zh","zh":"战星","zhAlt":"小鸟游星野（临战）","en":"Hoshino (Combat)","ja":"ホシノ（臨戦）","ko":"호시노(임전)","note":"指换装后的战斗形态","source":"社区"},
+    {"id":"x-zh-10","sub":"slang-zh","zh":"黑子","zhAlt":"白子＊恐怖","en":"Shiroko＊Terror","ja":"シロコ＊テラー","ko":"시로코＊테러","note":"另一条时间线的白子","source":"社区"},
+    {"id":"x-zh-11","sub":"slang-zh","zh":"蓝色恶魔","zhAlt":"阿洛娜","en":"Arona","ja":"アロナ","ko":"아로나","note":"抽卡全蓝时的怨念叫法","source":"社区"},
+    {"id":"x-zh-12","sub":"slang-zh","zh":"神秘狙","zhAlt":"黑馆晴奈","en":"Haruna","ja":"ハルナ","ko":"하루나","note":"神秘属性狙击手的简称","source":"社区"},
+    {"id":"x-zh-13","sub":"slang-zh","zh":"佐仓","zhAlt":"银镜伊织","en":"Iori","ja":"イオリ","ko":"이오리","note":"声优梗：伊织的CV是佐仓绫音","source":"社区"},
+    {"id":"x-ab-01","sub":"slang-abbr","zh":"BA","zhAlt":"蔚蓝档案","en":"Blue Archive","ja":"ブルアカ","ko":"블아","note":"各语言圈的简称并不相同","source":"官方"},
+    {"id":"x-ab-02","sub":"slang-abbr","zh":"总力","zhAlt":"总力战","en":"Total Assault","ja":"総力戦","ko":"총력전","note":"","source":"社区"},
+    {"id":"x-ab-03","sub":"slang-abbr","zh":"竞技场","zhAlt":"战术对抗战","en":"Tactical Challenge","ja":"戦術対抗戦","ko":"전술대항전","note":"","source":"社区"},
+    {"id":"x-ab-04","sub":"slang-abbr","zh":"专武","zhAlt":"专属武器","en":"Unique Weapon","ja":"固有武器","ko":"전용무기","note":"","source":"社区"},
+    {"id":"x-ab-05","sub":"slang-abbr","zh":"BD","zhAlt":"战术教育BD","en":"Tactical Education BD","ja":"戦術教育BD","ko":"전술교육BD","note":"直接沿用英文缩写","source":"社区"},
+    {"id":"x-ab-06","sub":"slang-abbr","zh":"笔记","zhAlt":"技术笔记","en":"Tech Notes","ja":"技術ノート","ko":"기술노트","note":"","source":"社区"},
+    {"id":"x-ab-07","sub":"slang-abbr","zh":"古物","zhAlt":"神秘古物","en":"Mystic Artifact","ja":"神秘の古物","ko":"신비의 고물","note":"","source":"社区"},
+    {"id":"x-ab-08","sub":"slang-abbr","zh":"碎片","zhAlt":"神名文字","en":"Eleph","ja":"神名文字","ko":"신명문자","note":"与“母猪石”区分：碎片指具体学生，母猪石指万能碎片","source":"社区"}
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "order": 6,
+  "id": "progression",
+  "zh": "养成与道具",
+  "en": "Items & Progression",
+  "desc": "货币、培养素材、装备与商店／制造系统。这一块是刷本与养成时最常查的名词。",
+  "subs": [
+    { "id": "prog-currency", "zh": "货币", "en": "Currencies" },
+    { "id": "prog-material", "zh": "培养素材", "en": "Materials" },
+    { "id": "prog-gear", "zh": "装备与专属武器", "en": "Gear & Unique Weapons" },
+    { "id": "prog-shop", "zh": "商店与制造", "en": "Shops & Crafting" }
+  ],
+  "entries": [
+    {"id":"p-cu-01","sub":"prog-currency","zh":"信用点","zhAlt":"金币（民间）","en":"Credits","ja":"クレジット","ko":"크레딧","note":"通用货币，养成时大量消耗","source":"官方"},
+    {"id":"p-cu-02","sub":"prog-currency","zh":"青辉石","zhAlt":"钻石 / 石头（民间）","en":"Pyroxene","ja":"青輝石","ko":"청휘석","note":"招募与回复AP用，可用有偿货币购买","source":"官方"},
+    {"id":"p-cu-03","sub":"prog-currency","zh":"神名文字","zhAlt":"学生碎片（民间）","en":"Eleph","ja":"神名文字","ko":"신명문자","note":"用于提升学生星级与专属武器","source":"官方"},
+    {"id":"p-cu-04","sub":"prog-currency","zh":"神名碎片","zhAlt":"母猪石（民间黑话）","en":"Divine Fragment","ja":"神名の欠片","ko":"신명의 파편","note":"万能碎片，可在碎片商店兑换学生神名文字","source":"官方"},
+    {"id":"p-cu-05","sub":"prog-currency","zh":"总力战硬币","zhAlt":"","en":"Total Assault Coin","ja":"総力戦コイン","ko":"총력전 코인","note":"总力战商店用","source":"官方"},
+    {"id":"p-cu-06","sub":"prog-currency","zh":"大决战硬币","zhAlt":"","en":"Grand Assault Coin","ja":"大決戦コイン","ko":"대결전 코인","note":"大决战商店用","source":"官方"},
+    {"id":"p-cu-07","sub":"prog-currency","zh":"战术硬币","zhAlt":"竞技场币（民间）","en":"Tactical Coin","ja":"戦術コイン","ko":"전술 코인","note":"战术对抗战产出","source":"官方"},
+    {"id":"p-cu-08","sub":"prog-currency","zh":"火力演习硬币","zhAlt":"演习币","en":"Firepower Exercise Coin","ja":"火力演習コイン","ko":"화력훈련 코인","note":"合同火力演习与综合战术测试产出","source":"官方"},
+    {"id":"p-cu-09","sub":"prog-currency","zh":"悬赏通缉硬币","zhAlt":"","en":"Bounty Coin","ja":"指名手配コイン","ko":"지명수배 코인","note":"只能在悬赏通缉商店使用","source":"官方"},
+    {"id":"p-cu-10","sub":"prog-currency","zh":"熟练证书","zhAlt":"","en":"Expert Certificate","ja":"熟達証書","ko":"숙달증서","note":"老师等级满级后的AP消耗转化而来","source":"官方"},
+    {"id":"p-ma-01","sub":"prog-material","zh":"战术教育BD","zhAlt":"BD（民间缩写）","en":"Tactical Education BD","ja":"戦術教育BD","ko":"전술교육BD","note":"提升EX技能等级，按学园区分","source":"官方"},
+    {"id":"p-ma-02","sub":"prog-material","zh":"技术笔记","zhAlt":"笔记本（民间）","en":"Tech Notes","ja":"技術ノート","ko":"기술노트","note":"提升普通／被动／辅助技能","source":"官方"},
+    {"id":"p-ma-03","sub":"prog-material","zh":"秘传笔记","zhAlt":"秘传书","en":"Secret Note","ja":"秘伝ノート","ko":"비전노트","note":"高阶技能素材","source":"官方"},
+    {"id":"p-ma-04","sub":"prog-material","zh":"神秘古物","zhAlt":"古物（民间缩写）","en":"Mystic Artifact","ja":"神秘の古物","ko":"신비의 고물","note":"技能强化素材，按系列与稀有度区分","source":"官方"},
+    {"id":"p-ma-05","sub":"prog-material","zh":"报告书","zhAlt":"经验书（民间）","en":"Activity Report","ja":"報告書","ko":"보고서","note":"提升学生等级","source":"官方"},
+    {"id":"p-ma-06","sub":"prog-material","zh":"合成用原料","zhAlt":"","en":"Crafting Material","ja":"合成用原料","ko":"합성용 원료","note":"制造系统“物质合成”的消耗材料","source":"官方"},
+    {"id":"p-ge-01","sub":"prog-gear","zh":"专属武器","zhAlt":"专武（民间缩写）","en":"Unique Weapon","ja":"固有武器","ko":"전용무기","note":"学生五星后开放，可继续强化","source":"官方"},
+    {"id":"p-ge-02","sub":"prog-gear","zh":"爱用品","zhAlt":"","en":"Favorite Item","ja":"愛用品","ko":"애용품","note":"提升学生属性与技能的特殊道具","source":"官方"},
+    {"id":"p-ge-03","sub":"prog-gear","zh":"装备","zhAlt":"","en":"Equipment","ja":"装備","ko":"장비","note":"分帽子、手套、鞋、饰品等部位","source":"官方"},
+    {"id":"p-ge-04","sub":"prog-gear","zh":"设计图","zhAlt":"图纸","en":"Blueprint","ja":"設計図","ko":"설계도","note":"制作装备用","source":"官方"},
+    {"id":"p-sh-01","sub":"prog-shop","zh":"制造","zhAlt":"","en":"Crafting","ja":"製造","ko":"제조","note":"投入素材制作道具的总系统","source":"官方"},
+    {"id":"p-sh-02","sub":"prog-shop","zh":"物质生成","zhAlt":"","en":"Generate","ja":"生成","ko":"생성","note":"用启动石直接生成道具","source":"官方"},
+    {"id":"p-sh-03","sub":"prog-shop","zh":"物质合成","zhAlt":"","en":"Synthesize","ja":"合成","ko":"합성","note":"把已有材料转换为指定材料","source":"官方"},
+    {"id":"p-sh-04","sub":"prog-shop","zh":"启动石","zhAlt":"大钥石（民间）","en":"Keystone","ja":"キーストーン","ko":"키스톤","note":"“物质生成”的消耗品","source":"官方"},
+    {"id":"p-sh-05","sub":"prog-shop","zh":"合成用启动石","zhAlt":"小钥石（民间）","en":"Crafting Keystone","ja":"合成用キーストーン","ko":"합성용 키스톤","note":"“物质合成”的消耗品，分四个稀有度","source":"官方"},
+    {"id":"p-sh-06","sub":"prog-shop","zh":"商店","zhAlt":"","en":"Shop","ja":"ショップ","ko":"상점","note":"用各种货币兑换养成素材","source":"官方"},
+    {"id":"p-sh-07","sub":"prog-shop","zh":"碎片商店","zhAlt":"神名文字商店","en":"Eleph Shop","ja":"欠片商店","ko":"파편 상점","note":"用神名碎片兑换学生碎片与专武素材","source":"官方"}
+  ]
+}

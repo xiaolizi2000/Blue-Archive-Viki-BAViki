@@ -1,0 +1,25 @@
+{
+  "order": 8,
+  "id": "story",
+  "zh": "剧情与活动",
+  "en": "Story & Events",
+  "desc": "主线篇章名与剧情／活动的类型名。篇章译名各服有差异，备注里标出日文原文供对照。",
+  "subs": [
+    { "id": "story-main", "zh": "主线篇章", "en": "Main Story" },
+    { "id": "story-side", "zh": "活动与支线", "en": "Events & Side Stories" }
+  ],
+  "entries": [
+    {"id":"t-ma-01","sub":"story-main","zh":"序章","zhAlt":"","en":"Prologue","ja":"プロローグ","ko":"프롤로그","note":"老师与阿洛娜相遇的开端","source":"官方"},
+    {"id":"t-ma-02","sub":"story-main","zh":"第一部 对策委员会篇","zhAlt":"Vol.1","en":"Vol.1 Countermeasure Committee","ja":"第1部 対策委員会編","ko":"제1부 대책위원회 편","note":"阿拜多斯篇","source":"官方"},
+    {"id":"t-ma-03","sub":"story-main","zh":"第二部 钟表花帕凡舞曲篇","zhAlt":"Vol.2，亦译“发条花之帕凡舞曲”","en":"Vol.2 Clockwork Flower Pavane","ja":"第2部 時計じかけの花のパヴァーヌ編","ko":"제2부 태엽장치 꽃의 파반느 편","note":"千年游戏开发部篇","source":"官方·简中"},
+    {"id":"t-ma-04","sub":"story-main","zh":"第三部 伊甸条约篇","zhAlt":"Vol.3","en":"Vol.3 Eden Treaty","ja":"第3部 エデン条約編","ko":"제3부 에덴 조약 편","note":"三一与格黑娜篇","source":"官方"},
+    {"id":"t-ma-05","sub":"story-main","zh":"第四部 卡班诺格的兔子篇","zhAlt":"Vol.4，SRT篇","en":"Vol.4 The Rabbit of Caerbannog","ja":"第4部 カルバノグの兎編","ko":"제4부 카르바노그의 토끼 편","note":"英文名取自亚瑟王传说中的兔子","source":"官方·简中"},
+    {"id":"t-ma-06","sub":"story-main","zh":"第五部 百花缭乱篇","zhAlt":"Vol.5","en":"Vol.5 Hyakka Ryouran","ja":"第5部 百花繚乱編","ko":"제5부 백화요란 편","note":"百鬼夜行篇","source":"官方"},
+    {"id":"t-ma-07","sub":"story-main","zh":"最终篇","zhAlt":"Final，奇迹的起点篇","en":"Final Volume","ja":"最終編","ko":"최종장","note":"全学园总力集结的收束章","source":"官方"},
+    {"id":"t-si-01","sub":"story-side","zh":"活动剧情","zhAlt":"活动","en":"Event Story","ja":"イベントストーリー","ko":"이벤트 스토리","note":"限时活动附带的独立剧本","source":"官方"},
+    {"id":"t-si-02","sub":"story-side","zh":"支线剧情","zhAlt":"","en":"Side Story","ja":"サイドストーリー","ko":"사이드 스토리","note":"","source":"官方"},
+    {"id":"t-si-03","sub":"story-side","zh":"复刻活动","zhAlt":"复刻","en":"Rerun Event","ja":"復刻イベント","ko":"복각 이벤트","note":"旧活动重新开放","source":"官方"},
+    {"id":"t-si-04","sub":"story-side","zh":"回忆大厅剧情","zhAlt":"","en":"Memorial Lobby Story","ja":"メモリアルロビー","ko":"메모리얼 로비","note":"好感度达标后解锁的个人剧情","source":"官方"},
+    {"id":"t-si-05","sub":"story-side","zh":"好感度剧情","zhAlt":"羁绊剧情","en":"Bond Story","ja":"絆ストーリー","ko":"인연 스토리","note":"随好感度等级开放的短篇","source":"官方"}
+  ]
+}

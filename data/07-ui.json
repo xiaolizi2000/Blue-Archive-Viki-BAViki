@@ -1,0 +1,32 @@
+{
+  "order": 7,
+  "id": "ui",
+  "zh": "界面与功能",
+  "en": "UI & Features",
+  "desc": "主界面入口、招募系统、社交功能与常见设置项。做界面汉化／英化对照时按这个小块查。",
+  "subs": [
+    { "id": "ui-home", "zh": "主界面", "en": "Home" },
+    { "id": "ui-gacha", "zh": "招募与卡池", "en": "Recruitment" },
+    { "id": "ui-social", "zh": "社交", "en": "Social" },
+    { "id": "ui-other", "zh": "其他功能", "en": "Other" }
+  ],
+  "entries": [
+    {"id":"u-ho-01","sub":"ui-home","zh":"主页","zhAlt":"大厅","en":"Home","ja":"ホーム","ko":"홈","note":"登录后的主界面","source":"官方"},
+    {"id":"u-ho-02","sub":"ui-home","zh":"咖啡厅","zhAlt":"","en":"Cafe","ja":"カフェ","ko":"카페","note":"放置学生提升好感度、产出信用点","source":"官方"},
+    {"id":"u-ho-03","sub":"ui-home","zh":"任务","zhAlt":"","en":"Mission","ja":"ミッション","ko":"미션","note":"每日／每周／成就任务","source":"官方"},
+    {"id":"u-ho-04","sub":"ui-home","zh":"邮箱","zhAlt":"","en":"Mail","ja":"メール","ko":"우편","note":"领取奖励与公告补偿","source":"官方"},
+    {"id":"u-ho-05","sub":"ui-home","zh":"公告","zhAlt":"通知","en":"Notice","ja":"お知らせ","ko":"공지","note":"","source":"官方"},
+    {"id":"u-ho-06","sub":"ui-home","zh":"学生一览","zhAlt":"学生","en":"Students","ja":"生徒","ko":"학생","note":"角色列表与养成入口","source":"官方"},
+    {"id":"u-ga-01","sub":"ui-gacha","zh":"招募","zhAlt":"抽卡","en":"Recruitment","ja":"募集","ko":"모집","note":"","source":"官方"},
+    {"id":"u-ga-02","sub":"ui-gacha","zh":"十连招募","zhAlt":"十连","en":"10x Recruitment","ja":"10連募集","ko":"10연차 모집","note":"","source":"官方"},
+    {"id":"u-ga-03","sub":"ui-gacha","zh":"限定招募","zhAlt":"限定池","en":"Limited Recruitment","ja":"限定募集","ko":"한정 모집","note":"","source":"官方"},
+    {"id":"u-ga-04","sub":"ui-gacha","zh":"复刻招募","zhAlt":"复刻池","en":"Pickup Reprint","ja":"復刻募集","ko":"복각 모집","note":"","source":"官方"},
+    {"id":"u-so-01","sub":"ui-social","zh":"社团","zhAlt":"公会","en":"Club","ja":"サークル","ko":"동아리","note":"玩家组织，上限30人（日服已扩至50）","source":"官方"},
+    {"id":"u-so-02","sub":"ui-social","zh":"好友","zhAlt":"","en":"Friend","ja":"フレンド","ko":"친구","note":"可借用好友的助战学生","source":"官方"},
+    {"id":"u-so-03","sub":"ui-social","zh":"助战","zhAlt":"支援","en":"Assist","ja":"お助け","ko":"지원","note":"总力战等玩法中借用他人的学生","source":"官方"},
+    {"id":"u-ot-01","sub":"ui-other","zh":"月卡","zhAlt":"","en":"Monthly Pass","ja":"マンスリーパス","ko":"월정액","note":"降低学园交流会的AP消耗","source":"官方"},
+    {"id":"u-ot-02","sub":"ui-other","zh":"老师等级","zhAlt":"","en":"Sensei Level","ja":"先生レベル","ko":"선생님 레벨","note":"消耗AP提升，影响体力上限","source":"官方"},
+    {"id":"u-ot-03","sub":"ui-other","zh":"体力","zhAlt":"AP","en":"AP","ja":"AP","ko":"AP","note":"Action Point，出击与扫荡消耗","source":"官方"},
+    {"id":"u-ot-04","sub":"ui-other","zh":"自动战斗","zhAlt":"AUTO","en":"Auto Battle","ja":"オート","ko":"자동전투","note":"","source":"官方"}
+  ]
+}

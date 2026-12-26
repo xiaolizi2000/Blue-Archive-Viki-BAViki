@@ -1,0 +1,36 @@
+{
+  "order": 2,
+  "id": "school",
+  "zh": "学园",
+  "en": "Academies",
+  "desc": "基沃托斯的各大学园，以及学园下属的特别班与分派。中文列以简中服（国服）官方译名为准，其他译名与民间叫法列在第二列。",
+  "subs": [
+    { "id": "school-big3", "zh": "三大校", "en": "The Big Three" },
+    { "id": "school-major", "zh": "主要学园", "en": "Major Academies" },
+    { "id": "school-sub", "zh": "分派与特别班", "en": "Factions & Classes" }
+  ],
+  "entries": [
+    {"id":"s-big-01","sub":"school-big3","zh":"歌赫娜学院","zhAlt":"格黑娜学园（日服写法）、格赫娜 / 欣嫩谷（民间）","en":"Gehenna Academy","ja":"ゲヘナ学園","ko":"게헨나 학원","note":"校风“自由与混沌”，与三一是百年死对头","source":"官方·简中"},
+    {"id":"s-big-02","sub":"school-big3","zh":"崔尼蒂综合学院","zhAlt":"三一综合学园（日服写法）、圣三一（民间）","en":"Trinity General School","ja":"トリニティ総合学園","ko":"트리니티 종합학원","note":"基沃托斯最大的教会系学园，校内有巨型大圣堂","source":"官方·简中"},
+    {"id":"s-big-03","sub":"school-big3","zh":"千禧年科技学院","zhAlt":"千年科学学园（日服写法）、千年（简称）","en":"Millennium Science School","ja":"ミレニアムサイエンススクール","ko":"밀레니엄 사이언스 스쿨","note":"历史最短但技术最强，校名源自“千年难题”","source":"官方·简中"},
+    {"id":"s-maj-01","sub":"school-major","zh":"阿拜多斯高等学院","zhAlt":"阿拜多斯高中（日服写法）、阿比多斯（民间）","en":"Abydos High School","ja":"アビドス高等学校","ko":"아비도스 고등학교","note":"全校只剩5名学生，背负巨额债务","source":"官方·简中"},
+    {"id":"s-maj-02","sub":"school-major","zh":"百鬼夜行联合学院","zhAlt":"百鬼夜行联合学园（日服写法）","en":"Allied Hyakkiyako Academy","ja":"百鬼夜行連合学院","ko":"백귀야행 연합학원","note":"没有正式学生会，由各社团松散联合","source":"官方·简中"},
+    {"id":"s-maj-03","sub":"school-major","zh":"山海经高等学院","zhAlt":"山海经高级中学（日服写法）","en":"Shanhaijing Academy","ja":"山海経高級中学校","ko":"산해경 고급중학교","note":"基沃托斯外缘的中华风学园","source":"官方·简中"},
+    {"id":"s-maj-04","sub":"school-major","zh":"红冬联邦学院","zhAlt":"红冬联邦学园（日服写法）、赤冬联邦学园（国际服）","en":"Red Winter Federal Academy","ja":"レッドウィンター連邦学園","ko":"붉은겨울 연방학원","note":"每周政变的极寒学园","source":"官方·简中"},
+    {"id":"s-maj-05","sub":"school-major","zh":"瓦尔基丽警员学院","zhAlt":"瓦尔基里警察学校（日服写法）、女武神警察学园（国际服）","en":"Valkyrie Police School","ja":"ヴァルキューレ警察学校","ko":"발키리 경찰학교","note":"负责基沃托斯治安的警察学校","source":"官方·简中"},
+    {"id":"s-maj-06","sub":"school-major","zh":"SRT特殊学院","zhAlt":"SRT特殊学园（日服写法）、SRT特种学院（民间）","en":"SRT Academy","ja":"SRT特殊学園","ko":"SRT 특수학원","note":"SRT = Special Response Team，直属学生会长","source":"官方·简中"},
+    {"id":"s-maj-07","sub":"school-major","zh":"阿里乌斯分院","zhAlt":"阿里乌斯分校（日服写法）、奥利斯分校（国际服）","en":"Arius Satellite School","ja":"アリウス分校","ko":"아리우스 분교","note":"从三一分裂出去的异端学园","source":"官方·简中"},
+    {"id":"s-maj-08","sub":"school-major","zh":"海兰德铁道学院","zhAlt":"高地人铁道学园（直译）、海兰德铁道学园（国际服）","en":"Highlander Railroad Academy","ja":"ハイランダー鉄道学園","ko":"하이랜더 철도학원","note":"掌管基沃托斯全域铁路网","source":"官方·简中"},
+    {"id":"s-maj-09","sub":"school-major","zh":"狂猎艺术学院","zhAlt":"狂猎艺术学园（日服写法）、Wildhunt（英文写法）","en":"Wildhunt Art Academy","ja":"ワイルドハント芸術学院","ko":"와일드헌트 예술학원","note":"艺术类学园，主线登场较少","source":"官方·简中"},
+    {"id":"s-maj-10","sub":"school-major","zh":"克罗诺斯学院","zhAlt":"克洛诺斯新闻学园（日服写法）","en":"Chronos Academy","ja":"クロノスジャーナリズムスクール","ko":"크로노스 저널리즘 스쿨","note":"以新闻报道介入各学园事件","source":"官方·简中"},
+    {"id":"s-maj-11","sub":"school-major","zh":"奥德赛海洋学院","zhAlt":"奥德赛海洋高中（日服写法）","en":"Odyssey Maritime School","ja":"オデュッセイア海洋高等学校","ko":"오디세이아 해양고등학교","note":"拥有豪华客轮“黄金羊毛号”","source":"官方·简中"},
+    {"id":"s-sub-01","sub":"school-sub","zh":"圣父派","zhAlt":"“帕特尔”分派","en":"Pater","ja":"パテル分派","ko":"파테르 파벌","note":"三一三大分派之一，拉丁语“父亲”，圣园未花曾任领袖","source":"官方·简中"},
+    {"id":"s-sub-02","sub":"school-sub","zh":"圣灵派","zhAlt":"“桑库特斯”分派","en":"Sanctus","ja":"サンクトゥス分派","ko":"상크투스 파벌","note":"三一三大分派之一，百合园圣娅为现任领袖","source":"官方·简中"},
+    {"id":"s-sub-03","sub":"school-sub","zh":"圣子派","zhAlt":"“菲利乌斯”分派","en":"Filius","ja":"フィリウス分派","ko":"필리우스 파벌","note":"三一三大分派之一，桐藤渚为现任领袖","source":"官方·简中"},
+    {"id":"s-sub-04","sub":"school-sub","zh":"约翰派","zhAlt":"","en":"Johannes","ja":"ヨハネ分派","ko":"요한네스 파벌","note":"三一的第四支分派，救护骑士团隶属其下","source":"官方"},
+    {"id":"s-sub-05","sub":"school-sub","zh":"227号特别班","zhAlt":"","en":"Class 227","ja":"227号クラス","ko":"227호 클래스","note":"红冬问题学生的收容班级","source":"官方"},
+    {"id":"s-sub-06","sub":"school-sub","zh":"183号特别班","zhAlt":"","en":"Class 183","ja":"183号クラス","ko":"183호 클래스","note":"红冬另一支特别班","source":"官方"},
+    {"id":"s-sub-07","sub":"school-sub","zh":"CCC 中央管制中心","zhAlt":"CCC","en":"Central Control Center","ja":"CCC（中央管制センター）","ko":"CCC","note":"高地人铁道学园的学生会组织","source":"官方"},
+    {"id":"s-sub-08","sub":"school-sub","zh":"知识解放战线","zhAlt":"知识解放前线（国际服旧译）","en":"Knowledge Liberation Front","ja":"知識解放戦線","ko":"지식해방전선","note":"红冬的反政府学生组织","source":"官方·国际服"}
+  ]
+}

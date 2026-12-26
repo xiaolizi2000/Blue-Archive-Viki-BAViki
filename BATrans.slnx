@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BATrans.App/BATrans.App.csproj" />
+    <Project Path="src/BATrans.Core/BATrans.Core.csproj" />
+  </Folder>
+</Solution>
