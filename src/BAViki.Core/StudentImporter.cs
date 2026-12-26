@@ -3,7 +3,7 @@ using System.Text.Json;
 using System.Text.Json.Serialization;
 using System.Text.RegularExpressions;
 
-namespace BATrans.Core;
+namespace BAViki.Core;
 
 /// <summary>
 /// 用 kivo.wiki（基沃托斯古书馆）导出的 students.json / schools.json 重建角色块。

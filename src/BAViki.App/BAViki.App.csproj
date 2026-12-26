@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
@@ -7,7 +7,11 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
-    <RootNamespace>BATrans.App</RootNamespace>
+    <RootNamespace>BAViki.App</RootNamespace>
+    <AssemblyName>BAViki</AssemblyName>
+    <Product>Blue Archive Viki</Product>
+    <AssemblyTitle>Blue Archive Viki (BAViki)</AssemblyTitle>
+    <Company>xiaolizi2000</Company>
     <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
     <ApplicationDefaultFont>Microsoft YaHei UI, 9pt</ApplicationDefaultFont>
     <!-- 固定版本号：避免外部环境变量 Version 覆盖，导致 NuGet 还原失败 -->
@@ -17,7 +21,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\BATrans.Core\BATrans.Core.csproj" />
+    <ProjectReference Include="..\BAViki.Core\BAViki.Core.csproj" />
   </ItemGroup>
 
   <ItemGroup>

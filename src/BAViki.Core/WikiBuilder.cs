@@ -3,7 +3,7 @@ using System.Text;
 using System.Text.Json;
 using System.Text.RegularExpressions;
 
-namespace BATrans.Core;
+namespace BAViki.Core;
 
 /// <summary>
 /// 把多种来源（StuArchive/Kivo 镜像、Kivo API、skyia REST API、内部 id 的 CSV、输入法词库…）

@@ -1,4 +1,4 @@
-# BATrans · 蔚蓝档案四语术语对照
+# Blue Archive Viki（BAViki）· 蔚蓝档案四语术语对照 + 资料库
 
 C# / .NET 10 + WinForms 写的离线术语工具：把《蔚蓝档案（Blue Archive）》的游戏内容做成 **中文 / English / 日本語 / 한국어** 四语对照表，按「大块 → 小块」两级分类索引，可检索、可只看官方译名，能导出 CSV / Markdown / JSON。
 
@@ -31,7 +31,7 @@ C# / .NET 10 + WinForms 写的离线术语工具：把《蔚蓝档案（Blue Arc
 **图形界面**
 
 ```
-src\BATrans.App\bin\Debug\net10.0-windows\BATrans.App.exe
+src\BAViki.App\bin\Debug\net10.0-windows\BAViki.exe
 ```
 
 - 左侧树：`全部词条` → 9 个大块 → 47 个小块，节点右侧是该类条数
@@ -45,20 +45,20 @@ src\BATrans.App\bin\Debug\net10.0-windows\BATrans.App.exe
 **命令行**
 
 ```
-BATrans.App.exe --check                           体检 + 打印分类统计
-BATrans.App.exe --export <目录>                   导出 CSV / Markdown / JSON（默认 export\）
-BATrans.App.exe --import-students <原始数据目录>   用 students.json 重建角色块
-BATrans.App.exe --shot <png> [词条id]             把界面渲染成图片（写文档用）
-BATrans.App.exe --help                            帮助
+BAViki.exe --check                           体检 + 打印分类统计
+BAViki.exe --export <目录>                   导出 CSV / Markdown / JSON（默认 export\）
+BAViki.exe --import-students <原始数据目录>   用 students.json 重建角色块
+BAViki.exe --shot <png> [词条id]             把界面渲染成图片（写文档用）
+BAViki.exe --help                            帮助
 ```
 
 **编译**
 
 ```
-dotnet build BATrans.slnx
+dotnet build BAViki.slnx
 ```
 
-> 解决方案是 `BATrans.slnx`（.NET 新格式），不是 `.sln`，`dotnet sln` 相关命令要写 `.slnx`。
+> 解决方案是 `BAViki.slnx`（.NET 新格式），不是 `.sln`，`dotnet sln` 相关命令要写 `.slnx`。
 > 本机环境变量 `Version=V7.26.22` 会被 MSBuild 当成项目版本号导致 restore 报 NU1105，所以两个 csproj 都写死了 `<Version>1.0.0</Version>`；碰到莫名报错先 `Remove-Item Env:Version`。
 > 用 PowerShell 验证 GUI / `--shot` 时必须 `Start-Process -Wait`，否则该次调用结束进程就被回收，截图来不及生成。
 > 列表是自绘 ListView：行底色要写在 `DrawSubItem` 里逐格填，**不能在 `DrawItem` 里整行填色**——否则鼠标悬停、滚动这类局部重绘时会把已画好的子列盖掉，只剩第一列文字。
@@ -100,8 +100,8 @@ dotnet build BATrans.slnx
 数据由 `data-raw\sources` 下的原始文件生成为 `data-wiki\wiki.json`：
 
 ```
-BATrans.App.exe --build-wiki data-raw\sources data-wiki\wiki.json
-BATrans.App.exe --shot-wiki export\wiki-students.png students s76
+BAViki.exe --build-viki data-raw\sources data-wiki\wiki.json
+BAViki.exe --shot-viki export\wiki-students.png students s76
 ```
 
 ### 按格式分类的数据源
@@ -171,11 +171,11 @@ BATrans.App.exe --shot-wiki export\wiki-students.png students s76
 #    https://agent-0808.github.io/BA-characters-internal-id/data/schools.json
 
 # 2. 重建角色块
-BATrans.App.exe --import-students data-raw data\04-character.json
+BAViki.exe --import-students data-raw data\04-character.json
 
 # 3. 复核 + 重新导出
-BATrans.App.exe --check
-BATrans.App.exe --export export
+BAViki.exe --check
+BAViki.exe --export export
 ```
 
 导入器会：按日文名把官方名册和你手写的词条对上（对上的保留你写的中文差异与备注，只补全名/星级/Spine），对不上的按学园新建；学园与小块 id 的映射写在 `StudentImporter.SchoolSub`，新增学园时加一行即可。
@@ -183,18 +183,18 @@ BATrans.App.exe --export export
 ## 七、工程结构
 
 ```
-BATrans.slnx
+BAViki.slnx
 ├─ data\                     9 个分类 JSON（词条数据，可直接改）
 ├─ data-raw\                 kivo 原始 students.json / schools.json 与旧版备份
 ├─ export\                   CSV / Markdown / JSON 导出、界面截图
 └─ src\
-   ├─ BATrans.Core\          与界面无关的核心库
+   ├─ BAViki.Core\          与界面无关的核心库
    │   ├─ Models.cs          CategoryBlock / SubCategory / TermEntry
    │   ├─ TermDatabase.cs    加载 JSON、校验、统计
    │   ├─ TermSearch.cs      四语分词检索
    │   ├─ ExportService.cs   CSV / Markdown / JSON 导出
    │   └─ StudentImporter.cs kivo 名册 → 角色块重建
-   └─ BATrans.App\           WinForms 界面 + 命令行
+   └─ BAViki.App\           WinForms 界面 + 命令行
        ├─ MainForm.cs        主窗口：树、列表、详情、搜索
        ├─ TermDetailPanel.cs 详情卡片（含全名行）
        ├─ Ui.cs / Theme.cs   自绘控件与配色

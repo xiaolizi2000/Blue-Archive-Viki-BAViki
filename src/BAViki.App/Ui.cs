@@ -1,7 +1,7 @@
 using System.Drawing;
 using System.Drawing.Drawing2D;
 
-namespace BATrans.App;
+namespace BAViki.App;
 
 internal sealed class BufferedListView : ListView
 {

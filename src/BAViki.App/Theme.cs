@@ -1,6 +1,6 @@
 using System.Drawing;
 
-namespace BATrans.App;
+namespace BAViki.App;
 
 /// <summary>界面配色与字体（蔚蓝档案风格的浅蓝 + 深藏青）。</summary>
 internal static class Theme

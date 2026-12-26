@@ -1,7 +1,7 @@
 using System.Drawing;
-using BATrans.Core;
+using BAViki.Core;
 
-namespace BATrans.App;
+namespace BAViki.App;
 
 /// <summary>右下角详情面板：显示一条词条的全部字段，并可一键复制。</summary>
 internal sealed class TermDetailPanel : CardPanel

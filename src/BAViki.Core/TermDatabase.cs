@@ -1,6 +1,6 @@
 using System.Text.Json;
 
-namespace BATrans.Core;
+namespace BAViki.Core;
 
 /// <summary>词库：按 “大块 → 小块 → 词条” 组织，全部来自 data/*.json。</summary>
 public sealed class TermDatabase

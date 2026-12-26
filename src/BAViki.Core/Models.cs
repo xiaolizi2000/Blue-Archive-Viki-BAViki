@@ -1,6 +1,6 @@
 using System.Text.Json.Serialization;
 
-namespace BATrans.Core;
+namespace BAViki.Core;
 
 /// <summary>一个大分类（大块），内部包含若干小分类（小块）与词条。</summary>
 public sealed class CategoryBlock

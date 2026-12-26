@@ -1,4 +1,4 @@
-namespace BATrans.App;
+namespace BAViki.App;
 
 /// <summary>定位 data-wiki\wiki.json：优先程序目录，再逐级向上找源码目录。</summary>
 internal static class WikiLocator

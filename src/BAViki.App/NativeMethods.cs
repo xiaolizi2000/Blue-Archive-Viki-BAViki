@@ -1,6 +1,6 @@
 using System.Runtime.InteropServices;
 
-namespace BATrans.App;
+namespace BAViki.App;
 
 internal static class NativeMethods
 {

@@ -1,9 +1,9 @@
 using System.Drawing;
 using System.Net.Http;
 using System.Text;
-using BATrans.Core;
+using BAViki.Core;
 
-namespace BATrans.App;
+namespace BAViki.App;
 
 /// <summary>资料库窗口：左侧分类、中间条目、右侧档案详情，带头像与全文简介。</summary>
 internal sealed class WikiForm : Form
@@ -39,7 +39,7 @@ internal sealed class WikiForm : Form
     public WikiForm(WikiLibrary lib)
     {
         _lib = lib;
-        Text = "BAViki 资料库 · 蔚蓝档案（非官方 Wiki）";
+        Text = "Blue Archive Viki（BAViki）· 资料库";
         StartPosition = FormStartPosition.CenterScreen;
         ClientSize = new Size(1280, 860);
         MinimumSize = new Size(980, 640);
@@ -544,14 +544,14 @@ internal sealed class WikiForm : Form
     }
 }
 
-/// <summary>头像/封面下载缓存，落盘到 %LOCALAPPDATA%\BATrans\cache。</summary>
+/// <summary>头像/封面下载缓存，落盘到 %LOCALAPPDATA%\BAViki\cache。</summary>
 internal static class Cache
 {
     public static byte[]? GetSync(string url) => Task.Run(() => GetAsync(url)).GetAwaiter().GetResult();
 
     private static readonly HttpClient Http = new() { Timeout = TimeSpan.FromSeconds(12) };
     private static readonly string Dir = Path.Combine(
-        Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "BATrans", "cache");
+        Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "BAViki", "cache");
 
     public static async Task<byte[]?> GetAsync(string url)
     {

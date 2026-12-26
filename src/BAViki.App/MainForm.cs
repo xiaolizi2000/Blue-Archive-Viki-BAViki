@@ -1,9 +1,9 @@
 using System.Diagnostics;
 using System.Drawing;
 using System.Drawing.Drawing2D;
-using BATrans.Core;
+using BAViki.Core;
 
-namespace BATrans.App;
+namespace BAViki.App;
 
 public sealed class MainForm : Form
 {
@@ -36,7 +36,7 @@ public sealed class MainForm : Form
     public MainForm(TermDatabase db)
     {
         _db = db;
-        Text = "BATrans · 蔚蓝档案四语术语对照";
+        Text = "Blue Archive Viki (BAViki) · 蔚蓝档案四语术语对照";
         var work = Screen.PrimaryScreen?.WorkingArea ?? new Rectangle(0, 0, 1440, 900);
         ClientSize = new Size(Math.Min(1280, Math.Max(1000, work.Width - 80)),
                               Math.Min(840, Math.Max(640, work.Height - 60)));
@@ -127,7 +127,7 @@ public sealed class MainForm : Form
 
         var help = TopMenu(menu, "帮助");
         help.DropDownItems.Add(Item("数据来源与校订说明", Keys.None, ShowSources));
-        help.DropDownItems.Add(Item("关于 BATrans", Keys.None, ShowAbout));
+        help.DropDownItems.Add(Item("关于 Blue Archive Viki", Keys.None, ShowAbout));
 
         MainMenuStrip = menu;
         return menu;
@@ -180,7 +180,7 @@ public sealed class MainForm : Form
             using (var glow = new SolidBrush(Color.FromArgb(26, 90, 160, 255)))
                 g.FillEllipse(glow, panel.Width - 240, -60, 220, 220);
 
-            TextRenderer.DrawText(g, "BATrans", Theme.Brand, new Point(24, 16), Color.White);
+            TextRenderer.DrawText(g, "BAViki", Theme.Brand, new Point(24, 16), Color.White);
             TextRenderer.DrawText(g, "蔚蓝档案 · 中 / 英 / 日 / 韩 四语术语对照", Theme.Ui,
                 new Point(140, 24), Color.FromArgb(168, 195, 232));
 
@@ -715,11 +715,11 @@ public sealed class MainForm : Form
 
     private static void Trace(string msg)
     {
-        // 仅调试用：设置 BATRANS_TRACE=1 时才写日志
-        if (Environment.GetEnvironmentVariable("BATRANS_TRACE") != "1") return;
+        // 仅调试用：设置 BAVIKI_TRACE=1 时才写日志
+        if (Environment.GetEnvironmentVariable("BAVIKI_TRACE") != "1") return;
         try
         {
-            File.AppendAllText(Path.Combine(Path.GetTempPath(), "batrans-trace.log"), msg + Environment.NewLine);
+            File.AppendAllText(Path.Combine(Path.GetTempPath(), "baviki-trace.log"), msg + Environment.NewLine);
         }
         catch
         {
@@ -787,7 +787,7 @@ public sealed class MainForm : Form
         }
         catch (Exception ex)
         {
-            MessageBox.Show(this, "重新加载失败：\n\n" + ex.Message, "BATrans", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            MessageBox.Show(this, "重新加载失败：\n\n" + ex.Message, "BAViki", MessageBoxButtons.OK, MessageBoxIcon.Warning);
         }
     }
 
@@ -799,7 +799,7 @@ public sealed class MainForm : Form
         }
         catch (Exception ex)
         {
-            MessageBox.Show(this, ex.Message, "BATrans", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            MessageBox.Show(this, ex.Message, "BAViki", MessageBoxButtons.OK, MessageBoxIcon.Warning);
         }
     }
 
@@ -808,7 +808,7 @@ public sealed class MainForm : Form
         using var dialog = new SaveFileDialog
         {
             Filter = csv ? "CSV 文件|*.csv" : "Markdown 文件|*.md",
-            FileName = csv ? "BATrans-四语术语表.csv" : "BATrans-四语术语表.md",
+            FileName = csv ? "BAViki-四语术语表.csv" : "BAViki-四语术语表.md",
             InitialDirectory = Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory)
         };
         if (dialog.ShowDialog(this) != DialogResult.OK) return;
@@ -819,12 +819,12 @@ public sealed class MainForm : Form
                 ? ExportService.ExportCsv(_db, dialog.FileName)
                 : ExportService.ExportMarkdown(_db, dialog.FileName);
             _statusLeft.Text = "已导出：" + path;
-            MessageBox.Show(this, $"已导出 {_db.Count} 条术语到：\n{path}", "BATrans",
+            MessageBox.Show(this, $"已导出 {_db.Count} 条术语到：\n{path}", "BAViki",
                 MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
         catch (Exception ex)
         {
-            MessageBox.Show(this, "导出失败：\n\n" + ex.Message, "BATrans", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            MessageBox.Show(this, "导出失败：\n\n" + ex.Message, "BAViki", MessageBoxButtons.OK, MessageBoxIcon.Warning);
         }
     }
 
@@ -859,7 +859,7 @@ public sealed class MainForm : Form
             if (!File.Exists(path))
             {
                 MessageBox.Show(this,
-                    "还没有生成资料库数据。\n\n先在命令行执行：\nBATrans.App.exe --build-wiki data-raw\\sources",
+                    "还没有生成资料库数据。\n\n先在命令行执行：\nBAViki.exe --build-viki data-raw\\sources",
                     "BAViki 资料库", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 return;
             }
@@ -870,17 +870,17 @@ public sealed class MainForm : Form
         }
         catch (Exception ex)
         {
-            MessageBox.Show(this, "打开 BAViki 资料库失败：\n" + ex.Message, "BATrans",
+            MessageBox.Show(this, "打开 BAViki 资料库失败：\n" + ex.Message, "BAViki",
                 MessageBoxButtons.OK, MessageBoxIcon.Error);
         }
     }
 
     private void ShowAbout()
     {        MessageBox.Show(this,
-            $"BATrans 1.0\n蔚蓝档案四语术语对照工具\n\n" +
+            $"Blue Archive Viki（BAViki）1.0\n蔚蓝档案四语术语对照 + BAViki 资料库\n\n" +
             $"大块 {_db.Blocks.Count} · 小块 {_db.Blocks.Sum(b => b.Subs.Count)} · 词条 {_db.Count}\n" +
             $"数据目录：{_db.SourceDirectory}",
-            "关于 BATrans", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            "关于 Blue Archive Viki", MessageBoxButtons.OK, MessageBoxIcon.Information);
     }
 
     protected override bool ProcessCmdKey(ref Message msg, Keys keyData)

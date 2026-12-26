@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BAViki.App/BAViki.App.csproj" />
+    <Project Path="src/BAViki.Core/BAViki.Core.csproj" />
+  </Folder>
+</Solution>

@@ -1,4 +1,4 @@
-namespace BATrans.Core;
+namespace BAViki.Core;
 
 /// <summary>四语模糊检索：空格分隔的多个关键词之间是“与”关系。</summary>
 public static class TermSearch

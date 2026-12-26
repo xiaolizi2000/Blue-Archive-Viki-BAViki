@@ -1,4 +1,4 @@
-namespace BATrans.App;
+namespace BAViki.App;
 
 /// <summary>定位 data 目录：先看程序目录，再逐级向上找，兼容 dotnet run 与发布后的单目录部署。</summary>
 internal static class DataLocator

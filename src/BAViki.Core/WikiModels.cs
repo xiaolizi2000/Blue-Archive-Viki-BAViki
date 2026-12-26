@@ -3,7 +3,7 @@ using System.Text.Encodings.Web;
 using System.Text.Json;
 using System.Text.Json.Serialization;
 
-namespace BATrans.Core;
+namespace BAViki.Core;
 
 /// <summary>一条档案字段（左标签右值）。</summary>
 public sealed class WikiField

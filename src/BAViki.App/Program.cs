@@ -1,7 +1,7 @@
 using System.Runtime.InteropServices;
-using BATrans.Core;
+using BAViki.Core;
 
-namespace BATrans.App;
+namespace BAViki.App;
 
 internal static class Program
 {
@@ -18,8 +18,8 @@ internal static class Program
         if (args.Length >= 2 && args[0].Equals("--shot", StringComparison.OrdinalIgnoreCase))
             return Shot(args[1], args.Length > 2 ? args[2] : null);
 
-        // 资料库截图：--shot-wiki <png> [分类id] [记录id]
-        if (args.Length >= 2 && args[0].Equals("--shot-wiki", StringComparison.OrdinalIgnoreCase))
+        // 资料库截图：--shot-viki <png> [分类id] [记录id]
+        if (args.Length >= 2 && (args[0].Equals("--shot-wiki", StringComparison.OrdinalIgnoreCase) || args[0].Equals("--shot-viki", StringComparison.OrdinalIgnoreCase)))
             return ShotWiki(args[1],
                 args.Length > 2 ? args[2] : "students",
                 args.Length > 3 ? args[3] : null);
@@ -60,7 +60,7 @@ internal static class Program
         {
             try
             {
-                File.WriteAllText(Path.Combine(Path.GetTempPath(), "batrans-error.log"),
+                File.WriteAllText(Path.Combine(Path.GetTempPath(), "baviki-error.log"),
                     DateTime.Now + Environment.NewLine + ex);
             }
             catch
@@ -68,7 +68,7 @@ internal static class Program
                 // 日志写不进去也不影响提示
             }
 
-            MessageBox.Show("启动失败：\n\n" + ex.Message, "BATrans",
+            MessageBox.Show("启动失败：\n\n" + ex.Message, "BAViki",
                 MessageBoxButtons.OK, MessageBoxIcon.Error);
             return 1;
         }
@@ -97,7 +97,7 @@ internal static class Program
                 {
                     try
                     {
-                        File.WriteAllText(Path.Combine(Path.GetTempPath(), "batrans-shot-error.log"),
+                        File.WriteAllText(Path.Combine(Path.GetTempPath(), "baviki-shot-error.log"),
                             DateTime.Now + Environment.NewLine + ex);
                     }
                     catch
@@ -139,7 +139,7 @@ internal static class Program
                 {
                     try
                     {
-                        File.WriteAllText(Path.Combine(Path.GetTempPath(), "batrans-shot-error.log"),
+                        File.WriteAllText(Path.Combine(Path.GetTempPath(), "baviki-shot-error.log"),
                             DateTime.Now + Environment.NewLine + ex);
                     }
                     catch
@@ -173,6 +173,7 @@ internal static class Cli
             case "import-students":
                 return ImportStudents(args);
             case "build-wiki":
+            case "build-viki":
                 return BuildWiki(args);
             case "help":
             case "h":
@@ -216,9 +217,9 @@ internal static class Cli
     {
         var db = TermDatabase.Load(DataLocator.Resolve());
         Directory.CreateDirectory(outDir);
-        var csv = ExportService.ExportCsv(db, Path.Combine(outDir, "BATrans-四语术语表.csv"));
-        var md = ExportService.ExportMarkdown(db, Path.Combine(outDir, "BATrans-四语术语表.md"));
-        var json = ExportService.ExportJson(db, Path.Combine(outDir, "BATrans-四语术语表.json"));
+        var csv = ExportService.ExportCsv(db, Path.Combine(outDir, "BAViki-四语术语表.csv"));
+        var md = ExportService.ExportMarkdown(db, Path.Combine(outDir, "BAViki-四语术语表.md"));
+        var json = ExportService.ExportJson(db, Path.Combine(outDir, "BAViki-四语术语表.json"));
         Console.WriteLine("已导出：");
         Console.WriteLine("  " + csv);
         Console.WriteLine("  " + md);
@@ -253,19 +254,20 @@ internal static class Cli
         return 0;
     }
 
-    private static void PrintHelp()    {
-        Console.WriteLine("BATrans —— 蔚蓝档案四语术语对照");
+    private static void PrintHelp()
+    {
+        Console.WriteLine("Blue Archive Viki (BAViki) —— 蔚蓝档案四语术语对照 + BAViki 资料库");
         Console.WriteLine();
-        Console.WriteLine("  BATrans.App.exe                 打开图形界面");
-        Console.WriteLine("  BATrans.App.exe --check         校验数据并打印分类统计");
-        Console.WriteLine("  BATrans.App.exe --export <dir>  导出 CSV + Markdown 到目录");
-        Console.WriteLine("  BATrans.App.exe --import-students <原始数据目录> [输出json]");
+        Console.WriteLine("  BAViki.exe                 打开图形界面");
+        Console.WriteLine("  BAViki.exe --check         校验数据并打印分类统计");
+        Console.WriteLine("  BAViki.exe --export <dir>  导出 CSV + Markdown 到目录");
+        Console.WriteLine("  BAViki.exe --import-students <原始数据目录> [输出json]");
         Console.WriteLine("                                  用 students.json / schools.json 重建角色块");
-        Console.WriteLine("  BATrans.App.exe --build-wiki [数据源目录] [输出json]");
+        Console.WriteLine("  BAViki.exe --build-viki [数据源目录] [输出json]");
         Console.WriteLine("                                  用多来源档案生成资料库（角色/学园/装备/道具/音乐/数据源）");
-        Console.WriteLine("  BATrans.App.exe --shot <png>    把主界面渲染成图片");
-        Console.WriteLine("  BATrans.App.exe --shot-wiki <png> [分类id] [记录id]");
+        Console.WriteLine("  BAViki.exe --shot <png>    把主界面渲染成图片");
+        Console.WriteLine("  BAViki.exe --shot-viki <png> [分类id] [记录id]");
         Console.WriteLine("                                  把资料库窗口渲染成图片");
-        Console.WriteLine("  BATrans.App.exe --help          显示本帮助");
+        Console.WriteLine("  BAViki.exe --help          显示本帮助");
     }
 }

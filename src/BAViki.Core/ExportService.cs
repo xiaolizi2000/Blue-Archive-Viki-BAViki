@@ -1,6 +1,6 @@
 using System.Text;
 
-namespace BATrans.Core;
+namespace BAViki.Core;
 
 /// <summary>导出为 CSV / Markdown，便于贴进表格或文档。</summary>
 public static class ExportService
@@ -68,7 +68,7 @@ public static class ExportService
     public static string ExportMarkdown(TermDatabase db, string path)
     {
         var sb = new StringBuilder();
-        sb.AppendLine("# 蔚蓝档案 四语术语对照表（BATrans）");
+        sb.AppendLine("# 蔚蓝档案 四语术语对照表（Blue Archive Viki · BAViki）");
         sb.AppendLine();
         sb.AppendLine($"> 生成时间：{DateTime.Now:yyyy-MM-dd HH:mm}　·　共 {db.Blocks.Count} 大块 / " +
                       $"{db.Blocks.Sum(b => b.Subs.Count)} 小块 / {db.Count} 条词条");
