@@ -8,6 +8,8 @@ C# / .NET 10 + WinForms 写的离线术语工具：把《蔚蓝档案（Blue Arc
 - 角色条目额外带 **全名（四语）+ 星级 + 限定 + Spine 内部文件名 + 皮肤数**
 - 纯离线、纯 JSON 数据，加词条不用改代码
 
+> **下载**：[BAViki-Setup-1.0.0.msi](https://github.com/xiaolizi2000/Blue-Archive-Viki-BAViki/releases/download/v1.0.0/BAViki-Setup-1.0.0.msi) ｜ [全部发行版](https://github.com/xiaolizi2000/Blue-Archive-Viki-BAViki/releases)
+
 ![主界面](export/ui-main.png)
 
 ## 一、分类索引（9 大块 · 47 小块）
