@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Product Id="*" Name="Blue Archive Viki (BAViki)" Language="2052" Version="1.0.0" Manufacturer="xiaolizi2000" UpgradeCode="8b3c1e0f-6a4d-4a7c-9f2e-3d5b7c9a1e64">
+    <Package InstallerVersion="500" Compressed="yes" InstallScope="perUser" Description="蔚蓝档案四语术语对照 + BAViki 资料库" Comments="Blue Archive Viki (BAViki)" />
+    <MajorUpgrade DowngradeErrorMessage="已经安装了更新版本的 Blue Archive Viki，请先卸载。" />
+    <MediaTemplate EmbedCab="yes" />
+    <Property Id="ARPCOMMENTS" Value="蔚蓝档案四语术语对照 + BAViki 资料库（离线）" />
+    <Property Id="WIXUI_INSTALLDIR" Value="INSTALLFOLDER" />
+    <WixVariable Id="WixUILicenseRtf" Value="$(sys.SOURCEFILEDIR)License.rtf" />
+    <UIRef Id="WixUI_InstallDir" />
+
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="LocalAppDataFolder">
+        <Directory Id="ProgramsFolder" Name="Programs">
+          <Directory Id="INSTALLFOLDER" Name="BAViki">
+            <Directory Id="DataFolder" Name="data" />
+            <Directory Id="WikiFolder" Name="data-wiki" />
+          </Directory>
+        </Directory>
+      </Directory>
+      <Directory Id="ProgramMenuFolder">
+        <Directory Id="AppMenuFolder" Name="BAViki" />
+      </Directory>
+      <Directory Id="DesktopFolder" />
+    </Directory>
+
+    <DirectoryRef Id="AppMenuFolder">
+      <Component Id="StartMenuShortcut" Guid="*">
+        <Shortcut Id="StartMenuLink" Name="Blue Archive Viki" Description="蔚蓝档案四语术语对照 + BAViki 资料库" Target="[INSTALLFOLDER]BAViki.exe" WorkingDirectory="INSTALLFOLDER" />
+        <RemoveFolder Id="RemoveAppMenuFolder" On="uninstall" />
+        <RegistryValue Root="HKCU" Key="Software\BAViki" Name="StartMenuShortcut" Type="integer" Value="1" KeyPath="yes" />
+      </Component>
+    </DirectoryRef>
+    <DirectoryRef Id="DesktopFolder">
+      <Component Id="DesktopShortcut" Guid="*">
+        <Shortcut Id="DesktopLink" Name="Blue Archive Viki" Description="蔚蓝档案四语术语对照 + BAViki 资料库" Target="[INSTALLFOLDER]BAViki.exe" WorkingDirectory="INSTALLFOLDER" />
+        <RegistryValue Root="HKCU" Key="Software\BAViki" Name="DesktopShortcut" Type="integer" Value="1" KeyPath="yes" />
+      </Component>
+    </DirectoryRef>
+
+    <Feature Id="Main" Title="Blue Archive Viki (BAViki)" Level="1" ConfigurableDirectory="INSTALLFOLDER">
+      <ComponentGroupRef Id="AppFiles" />
+      <ComponentRef Id="StartMenuShortcut" />
+      <ComponentRef Id="DesktopShortcut" />
+    </Feature>
+  </Product>
+
+  <Fragment>
+    <ComponentGroup Id="AppFiles">
+      <Component Id="Cmp_BAViki_Core_dll" Directory="INSTALLFOLDER" Guid="*">
+        <File Id="Fil_BAViki_Core_dll" Source="..\dist\publish\BAViki.Core.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="Cmp_BAViki_deps_json" Directory="INSTALLFOLDER" Guid="*">
+        <File Id="Fil_BAViki_deps_json" Source="..\dist\publish\BAViki.deps.json" KeyPath="yes" />
+      </Component>
+      <Component Id="Cmp_BAViki_dll" Directory="INSTALLFOLDER" Guid="*">
+        <File Id="Fil_BAViki_dll" Source="..\dist\publish\BAViki.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="Cmp_BAViki_exe" Directory="INSTALLFOLDER" Guid="*">
+        <File Id="Fil_BAViki_exe" Source="..\dist\publish\BAViki.exe" KeyPath="yes" />
+      </Component>
+      <Component Id="Cmp_BAViki_runtimeconfig_json" Directory="INSTALLFOLDER" Guid="*">
+        <File Id="Fil_BAViki_runtimeconfig_json" Source="..\dist\publish\BAViki.runtimeconfig.json" KeyPath="yes" />
+      </Component>
+      <Component Id="Cmp_data_wiki_wiki_json" Directory="WikiFolder" Guid="*">
+        <File Id="Fil_data_wiki_wiki_json" Source="..\dist\publish\data-wiki\wiki.json" KeyPath="yes" />
+      </Component>
+      <Component Id="Cmp_data_01_world_json" Directory="DataFolder" Guid="*">
+        <File Id="Fil_data_01_world_json" Source="..\dist\publish\data\01-world.json" KeyPath="yes" />
+      </Component>
+      <Component Id="Cmp_data_02_school_json" Directory="DataFolder" Guid="*">
+        <File Id="Fil_data_02_school_json" Source="..\dist\publish\data\02-school.json" KeyPath="yes" />
+      </Component>
+      <Component Id="Cmp_data_03_club_json" Directory="DataFolder" Guid="*">
+        <File Id="Fil_data_03_club_json" Source="..\dist\publish\data\03-club.json" KeyPath="yes" />
+      </Component>
+      <Component Id="Cmp_data_04_character_json" Directory="DataFolder" Guid="*">
+        <File Id="Fil_data_04_character_json" Source="..\dist\publish\data\04-character.json" KeyPath="yes" />
+      </Component>
+      <Component Id="Cmp_data_05_combat_json" Directory="DataFolder" Guid="*">
+        <File Id="Fil_data_05_combat_json" Source="..\dist\publish\data\05-combat.json" KeyPath="yes" />
+      </Component>
+      <Component Id="Cmp_data_06_progression_json" Directory="DataFolder" Guid="*">
+        <File Id="Fil_data_06_progression_json" Source="..\dist\publish\data\06-progression.json" KeyPath="yes" />
+      </Component>
+      <Component Id="Cmp_data_07_ui_json" Directory="DataFolder" Guid="*">
+        <File Id="Fil_data_07_ui_json" Source="..\dist\publish\data\07-ui.json" KeyPath="yes" />
+      </Component>
+      <Component Id="Cmp_data_08_story_json" Directory="DataFolder" Guid="*">
+        <File Id="Fil_data_08_story_json" Source="..\dist\publish\data\08-story.json" KeyPath="yes" />
+      </Component>
+      <Component Id="Cmp_data_09_slang_json" Directory="DataFolder" Guid="*">
+        <File Id="Fil_data_09_slang_json" Source="..\dist\publish\data\09-slang.json" KeyPath="yes" />
+      </Component>
+    </ComponentGroup>
+  </Fragment>
+</Wix>

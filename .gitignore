@@ -6,8 +6,11 @@ obj/
 *.user
 *.suo
 
-# 数据源缓存（可用 --build-wiki 重新抓取，不入库）
+# 数据源缓存（可用 --build-viki 重新生成，不入库）
 data-raw/sources/
+
+# 打包产物（安装包用 setup\build-setup.ps1 生成）
+dist/
 
 # 临时文件
 *.tmp

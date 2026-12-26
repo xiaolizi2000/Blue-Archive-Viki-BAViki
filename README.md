@@ -63,6 +63,30 @@ dotnet build BAViki.slnx
 > 用 PowerShell 验证 GUI / `--shot` 时必须 `Start-Process -Wait`，否则该次调用结束进程就被回收，截图来不及生成。
 > 列表是自绘 ListView：行底色要写在 `DrawSubItem` 里逐格填，**不能在 `DrawItem` 里整行填色**——否则鼠标悬停、滚动这类局部重绘时会把已画好的子列盖掉，只剩第一列文字。
 
+**安装包（MSI）**
+
+用 WiX Toolset v3.14 打一个安装包，一条命令搞定：
+
+```
+pwsh setup\build-setup.ps1              # 默认 1.0.0，产物 dist\BAViki-Setup-1.0.0.msi
+pwsh setup\build-setup.ps1 -Version 1.0.1
+```
+
+脚本会自动 `dotnet publish` → 按发布目录生成 `setup\Package.wxs`（文件列表、目录树都自动列）→ `candle` → `light`。
+
+安装包行为：
+
+| 项 | 值 |
+|---|---|
+| 安装位置 | `%LOCALAPPDATA%\Programs\BAViki`（当前用户，不弹 UAC） |
+| 界面 | WiX 标准 UI（中文）：许可协议 → 选择安装目录 → 进度 → 完成 |
+| 快捷方式 | 开始菜单 `BAViki\Blue Archive Viki` + 桌面 `Blue Archive Viki` |
+| 卸载 | 设置 → 应用 → 「Blue Archive Viki (BAViki)」，目录与快捷方式一并清掉 |
+| 升级 | 同一 UpgradeCode，装新版本会自动替换旧版本（降级会被拦） |
+| 静默安装 | `msiexec /i BAViki-Setup-1.0.0.msi /qn` |
+
+MSI 约 0.9 MB（cab 压缩了 2.6 MB 的 `wiki.json`）。装完的目录结构就是 `BAViki.exe` + `data\` 9 个 JSON + `data-wiki\wiki.json`，与发布目录一致。
+
 ## 三、译名取舍
 
 | 情况 | 处理 |
@@ -187,6 +211,8 @@ BAViki.slnx
 ├─ data\                     9 个分类 JSON（词条数据，可直接改）
 ├─ data-raw\                 kivo 原始 students.json / schools.json 与旧版备份
 ├─ export\                   CSV / Markdown / JSON 导出、界面截图
+├─ setup\                    安装包：build-setup.ps1 / Package.wxs / License.rtf
+├─ dist\                     打包临时目录：publish\ 与 BAViki-Setup-*.msi（不入库）
 └─ src\
    ├─ BAViki.Core\          与界面无关的核心库
    │   ├─ Models.cs          CategoryBlock / SubCategory / TermEntry
